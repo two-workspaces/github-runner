@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/github-runner?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=github-runner)
 
-A self-hosted GitHub Actions runner runs your workflow jobs on your own machine instead of GitHub's. This template runs one on Railway for a repository or a whole organization. It registers itself and keeps its registration across redeploys. Jobs get sudo, git, Node (through `actions/setup-node`), Python and a C compiler.
+A [self-hosted GitHub Actions runner](https://github.com/actions/runner) runs your workflow jobs on your own machine instead of GitHub's. This template runs one on Railway for a repository or a whole organization. It registers itself and keeps its registration across redeploys. Jobs get sudo, git, Node (through `actions/setup-node`), Python and a C compiler.
 
 This is a community template, not made or supported by GitHub.
 
