@@ -43,7 +43,7 @@ A runner registers once with a token that expires after an hour, then has to kee
 - **One job at a time:** a runner takes one job at a time. For parallel jobs, deploy the template again, or add replicas in the service's settings: each replica registers as its own runner. Name them apart with `RUNNER_NAME` if you deploy several services to the same repository.
 - **Memory:** about 100 MB idle. Jobs use what they need: light jobs ran at 0.5 GB, but builds of large projects want 2 GB or more.
 - **Updates:** the runner updates itself when GitHub releases a new version. Diagnostic logs are in `/home/runner/_diag`.
-- **Image:** `ghcr.io/two-workspaces/github-runner`, built from this repository's Dockerfile on `ghcr.io/actions/actions-runner:2.338.2`, with build-essential, Python 3, zip and xz added.
+- **Image:** `ghcr.io/two-workspaces/github-runner`, built from this repository's Dockerfile on `ghcr.io/actions/actions-runner:2.339.1`, with build-essential, Python 3, zip and xz added.
 
 ## Why Deploy GitHub Actions Runner on Railway?
 

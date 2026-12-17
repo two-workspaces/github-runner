@@ -1,6 +1,6 @@
 # GitHub Actions self-hosted runner for Railway: the official runner image, a few build
 # tools most workflows expect, and an entrypoint that registers it once and keeps it running.
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.1
 USER root
 # The official image is minimal. Compilers, Python and zip are what workflows most often
 # assume a Linux runner has; anything else can be installed in a job with sudo apt-get.
